@@ -1,0 +1,41 @@
+{
+  "forecast_mae_decades": 0.6767189145966803,
+  "naive_mae_decades": 0.8705618296956578,
+  "results": {
+    "No FEC": {
+      "goodput_gbps": 7.861,
+      "lost_frames_pct": 20.157,
+      "sla_miss_pct": 66.833
+    },
+    "RS(255,239) fixed": {
+      "goodput_gbps": 8.892,
+      "lost_frames_pct": 2.748,
+      "sla_miss_pct": 6.7
+    },
+    "RS(255,223) fixed": {
+      "goodput_gbps": 8.37,
+      "lost_frames_pct": 1.92,
+      "sla_miss_pct": 2.233
+    },
+    "RS(255,191) fixed": {
+      "goodput_gbps": 7.078,
+      "lost_frames_pct": 1.581,
+      "sla_miss_pct": 1.8
+    },
+    "Rule-based (reactive)": {
+      "goodput_gbps": 8.954,
+      "lost_frames_pct": 1.581,
+      "sla_miss_pct": 2.167
+    },
+    "ML (forecast)": {
+      "goodput_gbps": 9.123,
+      "lost_frames_pct": 1.589,
+      "sla_miss_pct": 2.167
+    },
+    "Oracle (cheats)": {
+      "goodput_gbps": 9.191,
+      "lost_frames_pct": 1.586,
+      "sla_miss_pct": 1.8
+    }
+  }
+}
